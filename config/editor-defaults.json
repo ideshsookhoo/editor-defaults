@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "description": "Editor defaults for indentation, whitespace, and per-language overrides.",
+  "defaults": {
+    "charset": "utf-8",
+    "end_of_line": "lf",
+    "insert_final_newline": true,
+    "trim_trailing_whitespace": true,
+    "indent_style": "space",
+    "indent_size": 2
+  },
+  "languages": {
+    "shell": {
+      "glob": "*.{sh,bash}",
+      "indent_style": "space",
+      "indent_size": 2,
+      "switch_case_indent": true
+    },
+    "json": {
+      "glob": "*.json",
+      "indent_style": "space",
+      "indent_size": 2
+    },
+    "toml": {
+      "glob": "*.toml",
+      "indent_style": "space",
+      "indent_size": 2
+    },
+    "yaml": {
+      "glob": "*.{yml,yaml}",
+      "indent_style": "space",
+      "indent_size": 2
+    },
+    "markdown": {
+      "glob": "*.md",
+      "trim_trailing_whitespace": false
+    },
+    "make": {
+      "glob": "Makefile",
+      "indent_style": "tab",
+      "indent_size": 4
+    }
+  },
+  "overrides": [
+    {
+      "glob": "*.rpc.json",
+      "indent_size": 2,
+      "note": "RPC endpoint fixtures keep stable diffs."
+    },
+    {
+      "glob": "endpoints/*.json",
+      "insert_final_newline": true,
+      "note": "Endpoint inventories are line-oriented JSON."
+    }
+  ]
+}
