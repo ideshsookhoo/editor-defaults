@@ -1,0 +1,32 @@
+# Annotated reference for config/editor-defaults.json.
+# TOML is used here for review notes, not as runtime input.
+
+[profile]
+version = 1
+source = "config/editor-defaults.json"
+
+[defaults]
+charset = "utf-8"
+end_of_line = "lf"
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = "space"
+indent_size = 2
+
+[languages.shell]
+glob = "*.{sh,bash}"
+indent_size = 2
+switch_case_indent = true
+
+[languages.markdown]
+glob = "*.md"
+trim_trailing_whitespace = false
+
+[overrides.rpc_json]
+glob = "*.rpc.json"
+indent_size = 2
+note = "RPC endpoint fixtures keep stable diffs."
+
+[notes]
+idempotency = "install never overwrites an existing editorconfig"
+validation = "check reads JSON with the Python standard library"
